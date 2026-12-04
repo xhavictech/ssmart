@@ -1,0 +1,16 @@
+{
+  "projectId": "prj_NyANe39h0kJR87tXvP2OpvhsCdKw",
+  "orgId": "team_xZjg7zr8sfUmVLNCFKa4fag0",
+  "projectName": "frontend",
+  "settings": {
+    "createdAt": 1786260953134,
+    "framework": "vite",
+    "devCommand": null,
+    "installCommand": null,
+    "buildCommand": "npm run build",
+    "outputDirectory": "dist",
+    "rootDirectory": null,
+    "directoryListing": false,
+    "nodeVersion": "24.x"
+  }
+}

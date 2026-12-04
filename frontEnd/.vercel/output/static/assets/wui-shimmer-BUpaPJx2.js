@@ -1,0 +1,1 @@
+import"./wui-shimmer-S_G_Cr24.js";
